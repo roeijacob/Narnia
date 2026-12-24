@@ -5,12 +5,6 @@ with a serverless AWS architecture.
 
 🚀 [Live Demo](YOUR_CLOUDFRONT_URL)
 
-## Features
-## Screenshots
-## System Architecture
-## Tech Stack
-## Getting Started
-## Contributors
 
 [מדריך בעברית לפריסה, בדיקות וחישוב העלויות](tools/docs/DEPLOYMENT-HE.md)
 
