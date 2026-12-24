@@ -3,7 +3,7 @@
 An AI-powered digital wardrobe application built
 with a serverless AWS architecture.
 
-🚀 [Live Demo](YOUR_CLOUDFRONT_URL)
+🚀 [Live Demo](https://d10dsxn6lum7iw.cloudfront.net)
 
 
 [מדריך בעברית לפריסה, בדיקות וחישוב העלויות](tools/docs/DEPLOYMENT-HE.md)
